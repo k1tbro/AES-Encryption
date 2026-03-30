@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+.env
+
+encrypt_text.txt
+decrypt_text.txt
+
+sample.txt
+sample.enc
+sample.dec.txt
